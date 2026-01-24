@@ -1,1 +1,18 @@
+soc2-grc-lab/
+│
+├── README.md
+│
+├── risk-register/
+│   └── risk_register_samirapay.xlsx
+│
+├── soc2-mapping/
+│   └── risk_to_soc2_mapping.xlsx
+│
+├── control-mapping/
+│   └── risk_to_control_mapping.xlsx
+│
+└── screenshots/
+    ├── risk_register_preview.png
+    ├── soc2_mapping_preview.png
+    └── control_mapping_preview.png
 
